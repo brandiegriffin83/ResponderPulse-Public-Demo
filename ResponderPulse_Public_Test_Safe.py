@@ -952,4 +952,67 @@ if nav == "🎤 Presentation Demo":
     st.warning("Use fictional examples only. The current prototype does not provide authentication, role-based access, or secure storage for real employee data.")
 
 
+st.markdown("""
+<style>
+
+/* Improve notification and message readability */
+[data-testid="stAlert"],
+[data-testid="stAlertContainer"] {
+    background: #EAF3FF !important;
+    border: 1px solid #6599D1 !important;
+    border-radius: 12px !important;
+}
+
+[data-testid="stAlert"] *,
+[data-testid="stAlertContainer"] * {
+    color: #102F59 !important;
+    opacity: 1 !important;
+}
+
+/* Improve text input and journal readability */
+[data-testid="stTextArea"] textarea,
+[data-testid="stTextInput"] input {
+    background-color: #FFFFFF !important;
+    color: #102F59 !important;
+}
+
+[data-testid="stTextArea"] textarea::placeholder,
+[data-testid="stTextInput"] input::placeholder {
+    color: #52657D !important;
+    opacity: 1 !important;
+}
+
+/* Improve slider visibility */
+[data-testid="stSlider"] [role="slider"] {
+    background-color: #F4BE35 !important;
+    border-color: #F4BE35 !important;
+    box-shadow: 0 0 0 3px #F4BE3533 !important;
+}
+
+[data-testid="stSlider"] [data-testid="stSliderThumbValue"] {
+    color: #F4BE35 !important;
+    font-weight: 800 !important;
+}
+
+/* Improve support resource readability */
+.resource,
+.support-item {
+    background: #EAF3FF !important;
+    color: #102F59 !important;
+}
+
+.resource *,
+.support-item * {
+    color: #102F59 !important;
+}
+
+.resource a,
+.support-item a {
+    color: #1456A0 !important;
+    text-decoration: underline !important;
+}
+
+</style>
+""", unsafe_allow_html=True)
+
 
